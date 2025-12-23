@@ -1,0 +1,183 @@
+[
+    {
+        "desc": "Implement a correct and efficient code solution to the given problem.",
+        "from_scratch": true,
+        "level": 5
+    },
+    {
+        "desc": "Rewrite the solution using a different but equally efficient algorithm. If no such alternative algorithm exists, report an error. The mutated code must have identical behavior (input/output, including output format) to the original code.",
+        "level": 5
+    },
+    {
+        "desc": "Replace primitive data structures with their modern standard library equivalents (e.g., replace `char*` with `std::string` in C++, or `int[]` with `ArrayList` in Java), if the program mainly uses primitive structures. Otherwise, if the program mainly uses the standard library equivalents, replace them with their primitive variation. If neither are used, report an error. The mutated code must have identical behavior (input/output, including output format) to the original code.",
+        "level": 5
+    },
+    {
+        "desc": "Refactor the code to a functional programming style, using features like streams, lambdas, and higher-order functions (e.g., `map`, `reduce`). Prioritize variable immutability. The mutated code must have identical behavior (input/output, including output format) to the original code.",
+        "level": 5
+    },
+    {
+        "desc": "Shorten the code without changing its behavior, for instance, by using ternary operators instead of if-else blocks, or list comprehensions instead of explicit loops. The mutated code must have identical behavior (input/output, including output format) to the original code.",
+        "level": 5
+    },
+    {
+        "desc": "Replace clear, descriptive variable names with vague ones (e.g., `user_profile` becomes `p`). A special case is to use generic single-letter variables (e.g., `i`, `j`) in a broad or complex scope where a more descriptive name is needed.",
+        "level": 4
+    },
+    {
+        "desc": "Use misleading names that imply a similar but incorrect data type or structure (e.g., renaming a list `users` to `user`, making `for user_obj in user:` confusing).",
+        "level": 4
+    },
+    {
+        "desc": "Introduce a variable that violates the prevailing case style of the codebase (e.g., `camelCase` variable or `PascalCase` variable in a file that uses snake_case variables).",
+        "level": 4
+    },
+    {
+        "desc": "Write expressions where operator precedence might be ambiguous by omitting clarifying parentheses (e.g., `i || j && k` instead of `i || (j && k)`, or `s & 1 << k` instead of `s & (1 << k)`).",
+        "level": 4
+    },
+    {
+        "desc": "Replace a named constant with its raw literal value, creating a 'magic number' that obscures the value's meaning (e.g., using `3.14159` directly instead of a constant like `PI`; using `100` instead of `n_samples`).",
+        "level": 4
+    },
+    {
+        "desc": "Create long 'Message Chains' that violate the Law of Demeter by coupling code to the internal structure of other objects (e.g., `customer.getProfile().getAddress().getCity()`). You can also mutate with submodules, e.g., `torch.nn.functional.softmax` instead of the common pactice to `import torch.nn.functional as F` and then use `F.softmax`.",
+        "level": 4
+    },
+    {
+        "desc": "Declare and initialize a seemingly relevant useful local variable whose value is never read or used anywhere.",
+        "level": 4
+    },
+    {
+        "desc": "Add trivially removable intermediate variables. For instance, you may write a verbose boolean expression where a simpler one would suffice (e.g., `if (condition) return true; else return false;` instead of `return condition;`); you may expand a simple higher-order function calling or list comprehensions into the full form with loops.",
+        "level": 4
+    },
+    {
+        "desc": "Introduce a block of unreachable 'dead code' that seemingly make sense, but can never be executed, such as code placed immediately after a `return` or `throw`/`raise` statement.",
+        "level": 4
+    },
+    {
+        "desc": "Combine multiple statements or expressions into an excessively lengthy single statement, exceeding common style guide length limits (>160 characters).",
+        "level": 4
+    },
+    {
+        "desc": "Increase the nesting depth of conditional logic without changing its behavior, making the code harder to follow (e.g., `if (a && b)` becomes `if (a) { if (b) { ... } }`).",
+        "level": 3
+    },
+    {
+        "desc": "Refactor sequential guard clauses into a deeply nested if/else structure, creating 'Arrowhead Code' that is difficult to read (e.g., `if !cond1 return;` becomes `if cond1 { if cond2 { ... } }`).",
+        "level": 3
+    },
+    {
+        "desc": "Replace direct control flow statements like `break` or `return` with a boolean control flag that is set within a loop or function and checked later, obscuring the exit logic.",
+        "level": 3
+    },
+    {
+        "desc": "Create a 'Long Method' by inlining the logic of several smaller, single-purpose helper functions into a single, massive function that handles too many tasks.",
+        "level": 3
+    },
+    {
+        "desc": "Introduce duplicated code. When calling the same user-defined function more than once, remove that function definition, and replace the function calls with the equivalent code, without changing its functionality.",
+        "level": 3
+    },
+    {
+        "desc": "Scatter a single piece of logic across many locations, requiring many edits for one conceptual change (e.g., replacing a central config value with hardcoded literals throughout the codebase).",
+        "level": 3
+    },
+    {
+        "desc": "Create tight coupling by having one module (or object) directly access the internal implementation details of another, bypassing its public API. Future changes to one will likely break the other.",
+        "level": 3
+    },
+    {
+        "desc": "Add unnecessary complexity through 'Speculative Generality' by creating abstract structures or overly configurable parameters for features that are not required.",
+        "level": 3
+    },
+    {
+        "desc": "Refactor code to use mutable global state instead of passing state through function parameters, creating hidden dependencies that make the code difficult to reason about and test.",
+        "level": 3
+    },
+    {
+        "desc": "Introduce an off-by-one error by changing a condition expression (e.g., `i < count` becomes `i <= count`), causing an incorrect number in boundary checks.",
+        "level": 2
+    },
+    {
+        "desc": "Swap a relational operator to flip a condition's logic (e.g., `value == MAX` becomes `value != MAX` or `value > MAX`).",
+        "level": 2
+    },
+    {
+        "desc": "Swap a logical operator to alter how a compound condition is evaluated (e.g., `cond1 && cond2` becomes `cond1 || cond2`), or invert a boolean check by adding or removing a negation operator (e.g., `!list.isEmpty()` becomes `list.isEmpty()`).",
+        "level": 2
+    },
+    {
+        "desc": "Swap an arithmetic operator for another of a similar type, yielding an incorrect result (e.g., `total + shipping` becomes `total - shipping`), or swap a bitwise operator for another, altering the logic of flag or mask operations (e.g., bitwise OR `|=` becomes bitwise AND `&=`).",
+        "level": 2
+    },
+    {
+        "desc": "Change the initial value of a variable to a wrong but plausible value (e.g., an accumulator `sum = 0` is initialized to `sum = 1`).",
+        "level": 2
+    },
+    {
+        "desc": "In an expression, substitute a variable with another incorrect but type-compatible variable from the current scope (e.g., `height * width` becomes `height * height`).",
+        "level": 2
+    },
+    {
+        "desc": "Change an array or list index to access a valid but incorrect element (e.g., `items[0]` becomes `items[1]`).",
+        "level": 2
+    },
+    {
+        "desc": "Swap the order of two or more arguments of compatible types in a function call (e.g., `setPosition(x, y)` becomes `setPosition(y, x)`).",
+        "level": 2
+    },
+    {
+        "desc": "Substitute a constant or enum member with another incorrect one from the same group (e.g., `Status.APPROVED` becomes `Status.REJECTED`).",
+        "level": 2
+    },
+    {
+        "desc": "Call a method on an immutable object but fail to assign the returned new object back to a variable (e.g., `my_str.toUpperCase();` instead of `my_str = my_str.toUpperCase();`).",
+        "level": 2
+    },
+    {
+        "desc": "Change a function's return statement to output a valid but incorrect local variable or expression.",
+        "level": 2
+    },
+    {
+        "desc": "Use a shallow copy where a deep copy is required, causing modifications to the copied object to unexpectedly alter the original object.",
+        "level": 1
+    },
+    {
+        "desc": "Completely remove a required, non-trivial step from a multi-step process (e.g., in a `load -> decrypt -> parse` pipeline, the entire `decrypt` step is removed).",
+        "level": 1
+    },
+    {
+        "desc": "Replace a correct algorithm with a plausible but functionally wrong one (e.g., implementing a shortest-path function with a simple DFS instead of Dijkstra's algorithm).",
+        "level": 1
+    },
+    {
+        "desc": "Fail to reset the state of per-item variables inside a loop, causing results from one iteration to corrupt all subsequent ones (e.g., an accumulator is not reset to zero).",
+        "level": 1
+    },
+    {
+        "desc": "Use a data structure fundamentally unsuited for the task, leading to incorrect or inefficient behavior (e.g., using a List instead of a HashSet for frequent existence checks).",
+        "level": 1
+    },
+    {
+        "desc": "Remove or incorrectly define the base case of a recursive function, leading to infinite recursion and a stack overflow (e.g., removing `if (n <= 1) return 1;` from a factorial function).",
+        "level": 1
+    },
+    {
+        "desc": "Mismanage an object's lifecycle or state machine, for instance, by attempting to use an object after it has been closed or before it has been properly initialized.",
+        "level": 1
+    },
+    {
+        "desc": "Replace a function that modifies its arguments in-place (a side-effect) with one that returns a new modified object, but fail to update the calling code to use the return value.",
+        "level": 1
+    },
+    {
+        "desc": "Remove essential validation logic at a system boundary (e.g., an API input), allowing corrupt or malicious data to propagate deep into the application.",
+        "level": 1
+    },
+    {
+        "desc": "Fundamentally misinterpret a data serialization format, for example, by consistently treating a date string as the wrong format (MM/DD/YYYY vs DD/MM/YYYY) or an integer as a string.",
+        "level": 1
+    }
+]
