@@ -2,8 +2,4 @@ src/data
 *pycache*
 tmp
 .vscode
-logs
-*.jsonl
-*.parquet
-*.png
 .DS_Store
