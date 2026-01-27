@@ -1,8 +1,5 @@
 # AXIOM: Benchmarking LLM-as-a-Judge for Code
 
-This is the open-source repository for paper `AXIOM: Benchmarking LLM-as-a-Judge for Code via Rule-Based Perturbation and Multisource Quality Calibration`.
-
-
 ## Directory Structure
 
 * `axiombench`: Contains all 1962 programs of **AXIOMBench**. Each line in the `*.jsonl` files can be loaded into the following class:
@@ -39,9 +36,10 @@ class Rule(BaseModel):
     level: int               # Score ceiling
 ```
 
-## Commandline Arguments
+## Command-Line Arguments
 
 Configurable in `src/config.py`:
 
 * `-s <dir>`: Data source directory.
 * `-f`: Whether to continue the current step for more data instead of restarting.
+
