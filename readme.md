@@ -1,5 +1,7 @@
 # AXIOM Repository
 
+This is the repository of the **AXIOM** framework and the **AXIOMBench** benchmark for code evaluation.
+
 ## Directory Structure
 
 * `axiombench`: Contains all 1962 programs of **AXIOMBench**. Each line in the `*.jsonl` files can be loaded into the following class:
